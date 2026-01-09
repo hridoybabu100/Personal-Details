@@ -92,6 +92,9 @@ body {
     padding-top: 86px;
     padding-left: 50px;
 }
+.about-box a {
+    text-decoration: none;
+}
 .about-box:hover {
     background-color: #d4d1cb;
     border: 1px solid black;
@@ -125,7 +128,82 @@ body {
     color: black;
 }
 
-@media screen and (max-width:1200px){}
+/* contact information desing  */
+
+#contact {
+    margin: 100px 0px;
+}
+#contact-parent {
+    display: flex;
+    /* justify-content: space-between; */
+    align-items: center;
+    gap: 200px;
+    justify-content: center;
+}
+.contact-contant h1 {
+    margin-bottom: 10px;
+   
+}
+.contact-contant p {
+    margin-bottom: 30px;
+     color: #1a1305;
+    font-size: 15px;
+}
+.contact-info form input {
+    width: 350px;
+    padding: 12px 5px;
+    border: none;
+    border-radius: 4px;
+}
+
+/* project section code hare  */
+#project {
+    margin: 120px 0px;
+}
+#project-head {
+    margin-bottom: 40px;
+}
+#project-head h1 {
+    font-size: 40px;
+}
+.project-parent {
+    display: flex;
+    justify-content: space-between; 
+    /* align-items: center;   */
+    margin-bottom: 50px;
+}
+.project-contant h2 {
+    font-weight: bold;
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+.project-contant p {
+    font-size: 15px;
+    /* letter-spacing: 2px;  */
+    color: cadetblue;
+}
+.project-img img {
+    width: 500px;
+    border-radius: 10px;
+}
+
+
+
+
+/* responsive desing  */
+
+@media screen and (max-width:1200px){
+    .project-parent {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+  
+    margin-bottom: 50px;
+}
+.project-contant p {
+  margin-bottom: 30px;
+}
+}
 @media screen and (max-width:1024px){
   .hero-parent {
 
@@ -172,6 +250,17 @@ body {
     flex-direction: column;
     justify-content: space-between;
     align-items: center;
+}
+#contact-parent {
+    display: flex;
+    /* justify-content: space-between; */
+    align-items: center;
+    flex-direction: column;
+    gap: 40px;
+    justify-content: center;
+}
+#project-head {
+    text-align: center;
 }
 }
 @media screen and (max-width:568px){
@@ -224,7 +313,21 @@ body {
 .identity-parent *{
     margin-bottom: 30px;
 }
-
+.contact-info form input {
+    width: 200px;
+    padding: 12px 5px;
+    border: none;
+    border-radius: 4px;
+}
+.project-img img {
+    width: 100%;
+}
+.project-contant {
+    text-align: center;
+}
+.project-contant p {
+  padding: 0px 15px;
+}
 
 
 }
